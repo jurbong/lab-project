@@ -1,0 +1,16 @@
+export const ROUTES = {
+  LOGIN: '/login',
+  SIGNUP: '/signup',
+  USERS: '/users',
+  USER_APPROVAL: '/users/approval',
+  LABORATORIES: '/laboratories',
+  LABORATORY_REGISTER: '/laboratories/register',
+  CHEMICALS: '/chemicals',
+  CHEMICAL_REGISTER: '/chemicals/register',
+  WASTES: '/wastes',
+  WASTE_REGISTER: '/wastes/register',
+  INSPECTIONS: '/inspections',
+  INSPECTION_REGISTER: '/inspections/register',
+  EDUCATIONS: '/educations',
+  EDUCATION_REGISTER: '/educations/register',
+};
